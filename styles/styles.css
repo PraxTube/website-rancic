@@ -4,8 +4,8 @@
 }
 
 @font-face {
-  font-family: 'Azeret';
-  src: url('../../fonts/Azeret.woff2') format('woff2');
+  font-family: 'EtBook';
+  src: url('../../fonts/et-book.woff') format('woff');
   font-weight: normal;
   font-style: normal;
 }
@@ -13,7 +13,7 @@
 body {
   background-color: white;
   color: black;
-  font-family: 'Azeret';
+  font-family: 'EtBook';
   font-size: 21px;
 }
 

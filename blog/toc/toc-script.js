@@ -1,6 +1,6 @@
 function insertToc() {
   const xhr = new XMLHttpRequest();
-  xhr.open('GET', '/blog/toc/toc.html', true);
+  xhr.open('GET', '/blog/toc.html', true);
 
   xhr.onload = function () {
     if (xhr.status === 200) {
