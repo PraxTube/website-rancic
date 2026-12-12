@@ -11,6 +11,6 @@ cd "$THIS_SCRIPT_LOCATION"
 
 odin run builder -debug -vet -strict-style
 
-# sudo rm -rf /var/www/html/
-# sudo mkdir -p /var/www/html/
-# sudo cp -r . /var/www/html/
+sudo rm -rf /var/www/html/
+sudo mkdir -p /var/www/html/
+sudo cp -r . /var/www/html/
